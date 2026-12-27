@@ -1,0 +1,13 @@
+@page "/"
+
+<RadzenStack Gap="1rem" Style="max-width: 480px; margin: 2rem auto; padding: 0 1rem;">
+    <RadzenCard>
+        <RadzenText TextStyle="TextStyle.H5">It works!</RadzenText>
+        <RadzenText>Button pressed @count times.</RadzenText>
+        <RadzenButton Text="Press me" Click="@(() => count++)" />
+    </RadzenCard>
+</RadzenStack>
+
+@code {
+    int count;
+}

@@ -1,0 +1,10 @@
+services:
+  myapp:
+    image: ghcr.io/nruhrold/rooserver-cicd-test:${IMAGE_TAG:-latest}
+    pull_policy: always
+    restart: unless-stopped
+    expose: ["8080"]
+    networks: [dokploy-network]
+networks:
+  dokploy-network:
+    external: true
